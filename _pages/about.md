@@ -60,6 +60,7 @@ Recent awards
 
 Professional service
 ======
+*   Member of the EACL conference Best Paper Award commitee (2027)
 * Senior Area Chair on NLP for the premier AI conference IJCAI (2026)
 * Area Chair for the EACL conference (2025)
 *   Member of the Coling conference Best Paper Award commitee (2025)
