@@ -39,7 +39,9 @@ Recent talks, projects, courses
 
 Recent awards
 ======
-* Spanish junior national prize by Oscar Sainz, 2026 
+* Spanish junior national prize by Oscar Sainz, 2026
+* Best paper award on the construction, evaluation, and use of language models, awarded by the Spanish RutaMdL consortium, 2026.
+* Best paper award of the Speech Language Models in Low-Resource Settings: Performance, Evaluation, and Bias Analysis (SPEAKABLE) workshop @ LREC 2026.
 * Best Spanish PhD on Artificial Intelligence by Oscar Sainz, 2025
 *  Fellow of the [AAIA](https://aaia-ai.org/fellows?words=agirre).
 *   I am deeply honored to have been elected full member of [Jakiunde](https://www.jakiunde.eus/en/), Academy of Sciences, Arts and Humanities of the Basque Country
