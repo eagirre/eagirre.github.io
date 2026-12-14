@@ -23,7 +23,7 @@ Recent talks, projects, courses
   keynote at AI & Data in Action event by Bic Gipuzkoa ([Donostia](https://www.bicgipuzkoa.eus/jornada-ai-data-in-action-transforma-datos-impulsa-negocio/), 2026),
   round table at Euskara Bildua #15 event - Adimen Artifiziala herriaren zerbitzura ([Donostia](https://euskarabildua.eus/), 2026),
   round table at AI and Basque event ([Bilbao](https://www.sabinoarana.eus/en/sala-de-prensa-convocatorias/sabino-arana-fundazioa-y-euskaltzaindia-organizan-una-jornada-para-reflexionar-sobre-los-retos-de-la-inteligencia-artificial-para-el-euskera), 2026),
-  round table at Joxe Azurmendi Kongresua: Euskal Pentsamenduaren ur-jauzia II ([Donostia](https://www.ueu.eus/jarduera-akademikoa/2411-joxe-azurmendi-kongresua-euskal-pentsamenduaren-ur-jauzia-ii)
+  round table at Joxe Azurmendi Kongresua: Euskal Pentsamenduaren ur-jauzia II ([Donostia](https://www.ueu.eus/jarduera-akademikoa/2411-joxe-azurmendi-kongresua-euskal-pentsamenduaren-ur-jauzia-ii), 2026)
 * [Deep Learning for Natural Language Processing course](https://hitz.eus/dl4nlp) (June 2026)
 * Scientific mentor on the AI stream for Creative Destruction Lab ([CDL](https://creativedestructionlab.com/)) at [CDL-San Sebastian](https://www.linkedin.com/company/cdl-san-sebastian/?lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3Bke9sttlMSayjVL1hdFA8RA%3D%3D) (2026, 2027)
 * Co-organizer and keynote speaker at [Open LLMs Basque Day](https://enpresadigitala.spri.eus/es/open-llm-basque-day-modelos-abiertos-de-ia-al-servicio-del-control-y-la-soberania-del-dato-en-la-empresa/), organized by SPRI (May 2026)
